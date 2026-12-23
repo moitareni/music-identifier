@@ -1,0 +1,62 @@
+# --- Python / ambiente virtual ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+dist/
+build/
+*.egg-info/
+
+# --- Caches de lint / tipos / testes ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Segredos e configurações locais ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+.colab-cli-oauth-config.json
+
+# --- Dados, bancos locais, logs e mídia (nunca versionar vídeos/stems) ---
+data/
+demo/
+tmp/
+temp/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.ogg
+
+# --- IDEs, SO e configurações locais de agentes ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.agents/

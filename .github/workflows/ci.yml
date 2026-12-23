@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install Python 3.12 and dependencies
+        run: |
+          uv python install 3.12
+          uv sync --frozen --extra dev --extra search --extra cli
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - name: Lint (ruff)
+        run: uv run ruff check src tests evaluation scripts
+
+      - name: Type check (mypy --strict)
+        run: uv run mypy src
+
+      - name: Tests (pytest)
+        run: uv run pytest -v
+
+      - name: Offline benchmark smoke check
+        run: uv run python evaluation/run_benchmark.py --mode offline
+
+      - name: Dependency audit (pip-audit)
+        run: uvx pip-audit --skip-editable

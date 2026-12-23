@@ -1,0 +1,98 @@
+{
+  "opaque_id": "show4_short_unidentified",
+  "language": "pt",
+  "duration_seconds": 61.0,
+  "engines_used": [
+    "whisper-large-v3"
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "Os que você quebrou, eu não quero mais",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.541,
+      "words": []
+    },
+    {
+      "start": 6.9,
+      "end": 11.3,
+      "text": "Sei que eu não sou mais com ele",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.541,
+      "words": []
+    },
+    {
+      "start": 11.3,
+      "end": 18.3,
+      "text": "Eu sei que ninguém não quer saber",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.541,
+      "words": []
+    },
+    {
+      "start": 18.3,
+      "end": 23.9,
+      "text": "Se você ainda quer viver",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.541,
+      "words": []
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "Me tão convencido",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.541,
+      "words": []
+    },
+    {
+      "start": 30.0,
+      "end": 37.8,
+      "text": "Inoculência (x2)",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    },
+    {
+      "start": 37.8,
+      "end": 43.0,
+      "text": "E ao caminho eu já não lembro mais",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    },
+    {
+      "start": 43.0,
+      "end": 46.3,
+      "text": "De aventura principal",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    },
+    {
+      "start": 46.3,
+      "end": 52.0,
+      "text": "Não me diga que você estudava",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    },
+    {
+      "start": 52.0,
+      "end": 54.8,
+      "text": "Aquele bem com calma",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    },
+    {
+      "start": 54.8,
+      "end": 59.9,
+      "text": "Eu já não me lembro mais",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.531,
+      "words": []
+    }
+  ]
+}

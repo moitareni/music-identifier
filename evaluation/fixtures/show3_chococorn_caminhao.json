@@ -1,0 +1,90 @@
+{
+  "opaque_id": "show3_chococorn_caminhao",
+  "language": "pt",
+  "duration_seconds": 61.0,
+  "engines_used": [
+    "whisper-large-v3"
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "text": "Por vós, meus pais, por fio, por sedentor,",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.596,
+      "words": []
+    },
+    {
+      "start": 5.1,
+      "end": 10.4,
+      "text": "eu não quero mais viver sem você.",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.596,
+      "words": []
+    },
+    {
+      "start": 10.4,
+      "end": 15.0,
+      "text": "Por feroz do mar, por fio, por sedentor,",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.596,
+      "words": []
+    },
+    {
+      "start": 15.1,
+      "end": 26.4,
+      "text": "eu não quero mais viver sem você.",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.596,
+      "words": []
+    },
+    {
+      "start": 26.4,
+      "end": 31.9,
+      "text": "Se o caminho eu já não entro mais",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.572,
+      "words": []
+    },
+    {
+      "start": 31.9,
+      "end": 35.7,
+      "text": "Se entro na piscina",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.572,
+      "words": []
+    },
+    {
+      "start": 35.7,
+      "end": 41.2,
+      "text": "A medida em que você escutava",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.572,
+      "words": []
+    },
+    {
+      "start": 41.2,
+      "end": 43.9,
+      "text": "A gente se enlouqueava",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.572,
+      "words": []
+    },
+    {
+      "start": 43.9,
+      "end": 47.3,
+      "text": "Eu já não entro mais",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.572,
+      "words": []
+    },
+    {
+      "start": 56.4,
+      "end": 58.4,
+      "text": "Obrigado.",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.589,
+      "words": []
+    }
+  ]
+}

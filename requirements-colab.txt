@@ -1,0 +1,6 @@
+audio-separator[gpu]
+faster-whisper
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+qwen-asr
+soundfile

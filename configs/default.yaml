@@ -1,0 +1,48 @@
+# Configuração padrão do MusicIdentifier (Fase 1)
+# Sobrescrevível via variáveis de ambiente com prefixo MUSIC_ID_ (ex.: MUSIC_ID_PROFILE=fast)
+
+profile: balanced
+
+languages:
+  - pt
+  - en
+
+cache_db: "data/cache.db"
+
+compute:
+  worker: colab
+  colab_session: music-identifier
+  default_gpu: L4
+  fallback_gpu: T4
+
+search:
+  providers:
+    searxng:
+      enabled: true
+      base_url: "http://127.0.0.1:8888"
+      rate_per_second: 0.4
+      jitter_min: 0.3
+      jitter_max: 0.8
+    local_index:
+      enabled: true
+      rate_per_second: 100.0
+    vagalume:
+      enabled: false
+      rate_per_second: 1.0
+    genius:
+      enabled: false
+      rate_per_second: 1.0
+    serper:
+      enabled: false
+      rate_per_second: 2.0
+    brave:
+      enabled: false
+      rate_per_second: 1.0
+
+fingerprinting:
+  shazam:
+    enabled: true
+    rate_per_second: 1.0
+  acrcloud:
+    enabled: false
+    rate_per_second: 1.0

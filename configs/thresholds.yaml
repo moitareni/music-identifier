@@ -1,0 +1,23 @@
+# Limiares de decisão (serão calibrados empiricamente na Fase 5 via curva Risco-Cobertura)
+calibrated: false
+
+# Regime: áudios longos (>= 45s) via verificação de letras
+long_confirmed_score: 0.72
+long_candidates_score: 0.42
+long_min_margin: 1.6
+long_min_regions: 2
+
+# Regime: clipes curtos (< 45s, ex.: Shorts/Reels)
+short_confirmed_score: 0.78
+short_candidates_score: 0.45
+short_min_margin: 1.8
+
+# Regime: áudios muito ruidosos / baixa concordância ASR
+noisy_confirmed_score: 0.80
+noisy_candidates_score: 0.48
+noisy_min_margin: 2.0
+noisy_min_ordered_matches: 3
+
+# Parâmetros gerais
+region_gap_seconds: 12.0
+min_distinctiveness_idf: 0.35

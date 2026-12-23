@@ -1,0 +1,43 @@
+# Golden Dataset inicial — avaliação cega (nenhum metadado é passado ao algoritmo)
+# Lembrete Fase 5: adicionar Magnólia Caru ("seja delicado por favor.") e ampliar para 20-30 casos cegos reais.
+
+cases:
+  - id: show2_bullet_bane_sentir
+    fixture: fixtures/show2_bullet_bane_sentir.json
+    regime: long_live
+    difficulty: easy
+    expected_artist: "Bullet Bane"
+    expected_track: "Sentir"
+    notes: "Show ao vivo 2m05, Whisper large-v3 no stem Mel-Band puro. Caso de referência positivo."
+
+  - id: show1_bullet_bane_sentir
+    fixture: fixtures/show1_bullet_bane_sentir.json
+    regime: low_snr_noisy
+    difficulty: hard
+    expected_artist: "Bullet Bane"
+    expected_track: "Sentir"
+    notes: "Show ao vivo 1m36 combinando Whisper large-v3 ('coproló') + Qwen3-ASR ('Não quero controlar.')."
+
+  - id: show3_chococorn_caminhao
+    fixture: fixtures/show3_chococorn_caminhao.json
+    regime: long_live
+    difficulty: hard
+    expected_artist: "Chococorn and the Sugarcanes"
+    expected_track: "Caminhão de Mudança"
+    notes: "Short 61s. Fragmento fiel porém genérico ('eu não quero mais viver sem você')."
+
+  - id: show4_short_unidentified
+    fixture: fixtures/show4_short_unidentified.json
+    regime: low_snr_noisy
+    difficulty: negative
+    expected_artist: null
+    expected_track: null
+    notes: "Short 61s não identificado e sem rótulo confirmado; esperado abstenção (UNIDENTIFIED)."
+
+  - id: show1_whisper_v2_hallucination
+    fixture: fixtures/show1_whisper_v2_hallucination.json
+    regime: low_snr_noisy
+    difficulty: negative
+    expected_artist: null
+    expected_track: null
+    notes: "Alucinação severa do Whisper v2 ('Acrópole é um movimento filosófico...'), com word_probs reais."

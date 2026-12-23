@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Arquitetura simplificada do MusicIdentifier">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .box { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .box-main { fill: #162233; stroke: #58a6ff; stroke-width: 1.5; }
+    .box-iso { fill: #161b22; stroke: #a371f7; stroke-width: 1.5; stroke-dasharray: 5 3; }
+    .box-gpu { fill: #231c2e; stroke: #a371f7; stroke-width: 1.5; }
+    .title { fill: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; text-anchor: middle; }
+    .sub { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; text-anchor: middle; }
+    .tag { fill: #bc8cff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; text-anchor: middle; }
+  </style>
+
+  <!-- Fundo -->
+  <rect class="bg" x="0.5" y="0.5" width="919" height="389" rx="12"/>
+
+  <!-- Conector CLI -> Orquestrador -->
+  <line x1="460" y1="78" x2="460" y2="108" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Barramento Orquestrador -> 5 modulos -->
+  <line x1="460" y1="160" x2="460" y2="184" stroke="#8b949e" stroke-width="1.6"/>
+  <line x1="105" y1="184" x2="825" y2="184" stroke="#8b949e" stroke-width="1.6"/>
+  <line x1="105" y1="184" x2="105" y2="206" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="286" y1="184" x2="286" y2="206" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="470" y1="184" x2="470" y2="206" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="654" y1="184" x2="654" y2="206" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="825" y1="184" x2="825" y2="206" stroke="#8b949e" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Conectores Audio e Transcricao -> GPU -->
+  <line x1="470" y1="274" x2="470" y2="308" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="654" y1="274" x2="654" y2="308" stroke="#58a6ff" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+
+  <!-- Camada 1: Entrada -->
+  <rect class="box" x="305" y="28" width="310" height="50" rx="8"/>
+  <text class="title" x="460" y="50">CLI (music-id) / API opcional</text>
+  <text class="sub" x="460" y="66">identify · search-transcript · doctor · calibrate</text>
+
+  <!-- Camada 2: Orquestrador -->
+  <rect class="box-main" x="330" y="110" width="260" height="50" rx="8"/>
+  <text class="title" x="460" y="132">Orquestrador</text>
+  <text class="sub" x="460" y="148">fast · balanced · deep_live</text>
+
+  <!-- Camada 3: Modulos -->
+  <rect class="box" x="24" y="208" width="162" height="66" rx="8"/>
+  <text class="title" x="105" y="236">Domínio</text>
+  <text class="sub" x="105" y="254">regras e tipos</text>
+
+  <rect class="box" x="202" y="208" width="168" height="66" rx="8"/>
+  <text class="title" x="286" y="236">Fingerprinting</text>
+  <text class="sub" x="286" y="254">Shazam / ACRCloud</text>
+
+  <rect class="box" x="386" y="208" width="168" height="66" rx="8"/>
+  <text class="title" x="470" y="236">Áudio</text>
+  <text class="sub" x="470" y="254">FFmpeg e separação</text>
+
+  <rect class="box" x="570" y="208" width="168" height="66" rx="8"/>
+  <text class="title" x="654" y="236">Transcrição</text>
+  <text class="sub" x="654" y="254">Whisper + Qwen3-ASR</text>
+
+  <rect class="box-iso" x="754" y="208" width="142" height="66" rx="8"/>
+  <text class="title" x="825" y="232">Busca de letras</text>
+  <text class="sub" x="825" y="249">FTS5 · SearXNG</text>
+  <text class="tag" x="825" y="264">módulo isolado</text>
+
+  <!-- Camada 4: GPU -->
+  <rect class="box-gpu" x="386" y="310" width="352" height="52" rx="8"/>
+  <text class="title" x="562" y="333">Worker de GPU (Colab ou local)</text>
+  <text class="sub" x="562" y="349">subprocessos isolados para não travar a VRAM</text>
+</svg>

@@ -1,0 +1,16 @@
+* text=auto
+
+# Windows batch scripts precisam de CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Código, config e documentação em LF
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.env.example text eol=lf

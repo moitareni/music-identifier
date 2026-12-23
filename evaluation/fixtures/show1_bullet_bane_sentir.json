@@ -1,0 +1,139 @@
+{
+  "opaque_id": "show1_bullet_bane_sentir",
+  "language": "pt",
+  "duration_seconds": 95.8,
+  "engines_used": [
+    "whisper-large-v3",
+    "qwen3-asr-1.7b"
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Acabou a...",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -1.267,
+      "words": []
+    },
+    {
+      "start": 2.9,
+      "end": 9.0,
+      "text": "...Colossus Fugitivo!",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -1.267,
+      "words": []
+    },
+    {
+      "start": 9.8,
+      "end": 13.0,
+      "text": "O palácio sem te ver...",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -1.267,
+      "words": []
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "...Promoção for Comer!",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -1.267,
+      "words": []
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": "Eu não quero um coproló!",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.527,
+      "words": []
+    },
+    {
+      "start": 44.0,
+      "end": 47.0,
+      "text": "Eu não quero um coproló!",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.527,
+      "words": []
+    },
+    {
+      "start": 52.0,
+      "end": 55.0,
+      "text": "Eu não quero um coproló!",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.527,
+      "words": []
+    },
+    {
+      "start": 55.0,
+      "end": 85.0,
+      "text": "Não quero sofrer, não quero sofrer, não quero sofrer.",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.723,
+      "words": []
+    },
+    {
+      "start": 85.0,
+      "end": 87.0,
+      "text": "Amém.",
+      "asr_engine": "whisper-large-v3",
+      "avg_logprob": -0.546,
+      "words": []
+    },
+    {
+      "start": 0.0,
+      "end": 17.4,
+      "text": "Agora começou o fim. Para não sentir tão tempo todo.",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 21.3,
+      "end": 22.2,
+      "text": "hum.",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 30.7,
+      "end": 36.5,
+      "text": "Não quero controlar.",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 45.1,
+      "end": 48.4,
+      "text": "Talvez um motor.",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 52.3,
+      "end": 70.0,
+      "text": "não teu amor não não teu amor não",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 73.6,
+      "end": 78.0,
+      "text": "Aquele som, lá.",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    },
+    {
+      "start": 80.7,
+      "end": 88.9,
+      "text": "Olha o futuro, ah!",
+      "asr_engine": "qwen3-asr-1.7b",
+      "avg_logprob": null,
+      "words": []
+    }
+  ]
+}

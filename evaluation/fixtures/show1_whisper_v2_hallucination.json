@@ -1,0 +1,295 @@
+{
+  "opaque_id": "show1_whisper_v2_hallucination",
+  "language": "pt",
+  "duration_seconds": 95.68,
+  "engines_used": [
+    "whisper-large-v2"
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.4,
+      "text": "Acrópole é um movimento filosófico internacional, independente e sem fins lucrativos, baseado na Cultura, Filosofia e Voluntariado.",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -0.454,
+      "words": [
+        {
+          "text": "Acrópole",
+          "start": 0.0,
+          "end": 1.12,
+          "prob": 0.211
+        },
+        {
+          "text": "é",
+          "start": 1.12,
+          "end": 2.44,
+          "prob": 0.622
+        },
+        {
+          "text": "um",
+          "start": 2.44,
+          "end": 3.72,
+          "prob": 0.324
+        },
+        {
+          "text": "movimento",
+          "start": 3.72,
+          "end": 3.74,
+          "prob": 0.861
+        },
+        {
+          "text": "filosófico",
+          "start": 3.74,
+          "end": 4.1,
+          "prob": 0.895
+        },
+        {
+          "text": "internacional,",
+          "start": 4.1,
+          "end": 7.44,
+          "prob": 0.529
+        },
+        {
+          "text": "independente",
+          "start": 7.44,
+          "end": 7.44,
+          "prob": 0.929
+        },
+        {
+          "text": "e",
+          "start": 7.44,
+          "end": 9.92,
+          "prob": 0.999
+        },
+        {
+          "text": "sem",
+          "start": 9.92,
+          "end": 9.92,
+          "prob": 0.793
+        },
+        {
+          "text": "fins",
+          "start": 9.92,
+          "end": 9.92,
+          "prob": 0.917
+        },
+        {
+          "text": "lucrativos,",
+          "start": 9.92,
+          "end": 9.92,
+          "prob": 0.948
+        },
+        {
+          "text": "baseado",
+          "start": 9.92,
+          "end": 10.34,
+          "prob": 0.834
+        },
+        {
+          "text": "na",
+          "start": 10.34,
+          "end": 10.34,
+          "prob": 0.531
+        },
+        {
+          "text": "Cultura,",
+          "start": 10.34,
+          "end": 10.34,
+          "prob": 0.551
+        },
+        {
+          "text": "Filosofia",
+          "start": 10.58,
+          "end": 10.98,
+          "prob": 0.958
+        },
+        {
+          "text": "e",
+          "start": 10.98,
+          "end": 12.62,
+          "prob": 0.997
+        },
+        {
+          "text": "Voluntariado.",
+          "start": 12.62,
+          "end": 17.08,
+          "prob": 0.877
+        }
+      ]
+    },
+    {
+      "start": 21.3,
+      "end": 22.15,
+      "text": "Obrigada!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -1.17,
+      "words": [
+        {
+          "text": "Obrigada!",
+          "start": 21.3,
+          "end": 22.12,
+          "prob": 0.434
+        }
+      ]
+    },
+    {
+      "start": 30.7,
+      "end": 36.5,
+      "text": "NÃO PERDAMOS AGORA!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -1.029,
+      "words": [
+        {
+          "text": "NÃO",
+          "start": 30.7,
+          "end": 31.42,
+          "prob": 0.585
+        },
+        {
+          "text": "PERDAMOS",
+          "start": 31.42,
+          "end": 32.32,
+          "prob": 0.379
+        },
+        {
+          "text": "AGORA!",
+          "start": 32.32,
+          "end": 32.92,
+          "prob": 0.533
+        }
+      ]
+    },
+    {
+      "start": 45.1,
+      "end": 48.4,
+      "text": "Parabéns, Gonçalo!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -1.068,
+      "words": [
+        {
+          "text": "Parabéns,",
+          "start": 45.1,
+          "end": 46.44,
+          "prob": 0.595
+        },
+        {
+          "text": "Gonçalo!",
+          "start": 46.58,
+          "end": 47.44,
+          "prob": 0.607
+        }
+      ]
+    },
+    {
+      "start": 52.25,
+      "end": 70.0,
+      "text": "Ate o papo! Ate o papo! Ate o papo!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -0.769,
+      "words": [
+        {
+          "text": "Ate",
+          "start": 52.25,
+          "end": 53.35,
+          "prob": 0.145
+        },
+        {
+          "text": "o",
+          "start": 53.35,
+          "end": 53.61,
+          "prob": 0.569
+        },
+        {
+          "text": "papo!",
+          "start": 53.61,
+          "end": 54.21,
+          "prob": 0.392
+        },
+        {
+          "text": "Ate",
+          "start": 59.05,
+          "end": 60.45,
+          "prob": 0.488
+        },
+        {
+          "text": "o",
+          "start": 60.45,
+          "end": 60.93,
+          "prob": 0.988
+        },
+        {
+          "text": "papo!",
+          "start": 60.93,
+          "end": 61.33,
+          "prob": 0.88
+        },
+        {
+          "text": "Ate",
+          "start": 65.95,
+          "end": 67.35,
+          "prob": 0.761
+        },
+        {
+          "text": "o",
+          "start": 67.35,
+          "end": 67.93,
+          "prob": 0.996
+        },
+        {
+          "text": "papo!",
+          "start": 67.93,
+          "end": 68.61,
+          "prob": 0.854
+        }
+      ]
+    },
+    {
+      "start": 73.6,
+      "end": 77.95,
+      "text": "AAAAAAAAHHHHH! NÃO!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -1.176,
+      "words": [
+        {
+          "text": "AAAAAAAAHHHHH!",
+          "start": 73.6,
+          "end": 74.7,
+          "prob": 0.206
+        },
+        {
+          "text": "NÃO!",
+          "start": 75.14,
+          "end": 75.84,
+          "prob": 0.549
+        }
+      ]
+    },
+    {
+      "start": 80.7,
+      "end": 88.9,
+      "text": "Eu quero voltar!",
+      "asr_engine": "whisper-large-v2",
+      "avg_logprob": -1.147,
+      "words": [
+        {
+          "text": "Eu",
+          "start": 80.7,
+          "end": 81.28,
+          "prob": 0.136
+        },
+        {
+          "text": "quero",
+          "start": 81.28,
+          "end": 81.8,
+          "prob": 0.834
+        },
+        {
+          "text": "voltar!",
+          "start": 81.8,
+          "end": 83.34,
+          "prob": 0.459
+        }
+      ]
+    }
+  ]
+}

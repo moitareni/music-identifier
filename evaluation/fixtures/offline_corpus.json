@@ -1,0 +1,37 @@
+[
+  {
+    "artist": "Bullet Bane",
+    "track": "Sentir",
+    "source": "offline_fixture",
+    "url": "https://www.letras.mus.br/bullet-bane/sentir/",
+    "lyrics": "Ei eu acho que já vi\nTô de paz eu já não ligo mais\nPrefiro arriscar do que nunca sentir\nAmar às vezes machucou\nEu quero sentir\nNão deixo de sentir\nO que o coração sentir\nEu não vou me machucar\nEu deixo explodir\nNão quero controlar\nO que o coração sentir"
+  },
+  {
+    "artist": "Bullet Bane",
+    "track": "Cura",
+    "source": "offline_fixture",
+    "url": "https://www.letras.mus.br/bullet-bane/cura/",
+    "lyrics": "No silêncio do quarto o tempo parou\nBusco a cura que ficou pra trás\nAs cicatrizes mostram quem eu sou\nMas amanhã eu vou recomeçar"
+  },
+  {
+    "artist": "Banda Exemplo Pop",
+    "track": "Viver Sem Você",
+    "source": "offline_fixture",
+    "url": "https://www.letras.mus.br/banda-exemplo-pop/viver-sem-voce/",
+    "lyrics": "Eu não quero mais viver sem você\nQuando a noite chega eu lembro do teu olhar\nTodo dia eu espero você voltar\nPra gente poder recomeçar"
+  },
+  {
+    "artist": "Banda Exemplo Sertanejo",
+    "track": "Solidão na Estrada",
+    "source": "offline_fixture",
+    "url": "https://www.letras.mus.br/banda-exemplo-sertanejo/solidao-na-estrada/",
+    "lyrics": "Eu não quero mais viver sem você\nMeu coração não aguenta tanta saudade\nNa estrada vazia só penso em voltar\nPra casa onde deixei o meu amor"
+  },
+  {
+    "artist": "Banda Exemplo Rock",
+    "track": "Noite Sem Fim",
+    "source": "offline_fixture",
+    "url": "https://www.letras.mus.br/banda-exemplo-rock/noite-sem-fim/",
+    "lyrics": "As luzes da cidade se apagaram\nE a chuva fina molha o asfalto frio\nCorrendo contra o vento sem direção\nA noite inteira não tem fim"
+  }
+]
